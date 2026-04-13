@@ -1,0 +1,29 @@
+body{
+    font-size: 20px;
+    font-family: cursive;
+    text-align: end;
+    color: #f5ffa8;
+    background: #880909;
+
+}
+article{
+    background: #df2141;
+    padding: 45px;
+    margin: 40px;
+    font-size: 16px;
+    border-radius: 8%;
+}
+main{
+    border:5px solid rgb(230, 243, 235);
+    /* boder raduis is 5px */
+    /* width: 87%; for adjustment of size of displayed stuff*/
+    /* width: 90vw; */
+}
+section{
+    border: 2px dotted goldenrod;
+    /* height: 150vh;
+    width: 70vw; */
+}   
+h2{
+    font-size: 40px;
+}

@@ -1,0 +1,68 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+.container{
+
+    height: 400px;
+    border: 2px solid red;
+    display: flex;
+    /* flex-direction: row; */
+    /* flex-wrap: wrap; */
+    /* flex-wrap: wrap-reverse; */
+    /* wrap is used to adjust the component and blovk in the webpage that let widow to wrap and adjust the component in the window. reverse wrap : reverse the component placement */
+
+    /*! row-gap: 10px;*/
+     column-gap: 10px; 
+     /*  
+     >>> so, basically to adjust the boxes in web page means making the gap between between the box in behalf og row and col both we can use or the option is that we also can use the only one command that gap:10px*/
+    /* gap: 10px; */
+
+    /* flex-flow: wrap row ; its aslo similar to this two wrap row and col */
+
+
+    /* !justify-content: flex-start  
+        its used to set the component at the web at right left and center , so basically start is used for left and end to right and center for center itself*/
+
+    justify-content: flex-end;
+
+    /* ! justify-content: space-around;
+    justify the space on the webpage using the space-around, space-evenly, space-between */
+
+    justify-content: space-around;
+
+    /* align-items: flex-start; flex-end, flex-center
+    used to align the component  */
+    align-items: flex-start;
+
+    align-content: center;
+
+
+
+
+}
+
+.box{
+    border: 2px solid green;
+    margin: 0;
+    width: 80px;
+
+}
+
+
+
+/* we are using the flex properity for order */
+#box-1{
+
+    /* order: 1; */
+    /* flex-grow: 1; */
+    /* flex-shrink: 20; */
+    /* flex-basis: 25%; */
+    align-self: center;
+}
+#box-4{
+    /* order: 4; */
+}

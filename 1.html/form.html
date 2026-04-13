@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form.html</title>
+</head>
+<body>
+    <h2>Form in HTML</h2>
+    <form action="img_tag.html">
+    <label for="fname"> Enter anything u wanna : </label> 
+    <input id="fname" type="text" minlength="5" maxlength="20" required>
+    <br><hr>
+
+    <label for="f1name"> First name: </label> 
+    <input id="f1name" type="text" value="shakti">
+    <br><hr>
+
+    <label for="f2name"> Middle name : </label> 
+    <input id="f2name" type="text" disabled>
+    <br><hr>
+
+    <label for="age">Age</label>
+    <input id="age" type="number">
+    <br><hr>
+
+    <label for="email">Email</label>
+    <input id="email" type="email">
+    <br><hr>
+
+    <label for="dog">Date of JOOINING</label>
+    <input id="dog" type="date">
+    <br><hr>
+
+    <label for="pass">Password</label>
+    <input id="pass" type="password">
+    <br><hr>
+
+    <p>Enter your shirt size</p>
+    <input type="radio" name="shirtsize" id="small" type="small" /><label for="samll">S</label>
+    <input type="radio" name="shirtsize" id="medium" checked type="medium"/><label for="medium">M</label>
+    <input type="radio" name="shirtsize" id="high" type="high" /><label for="high">XL</label>
+    <br><hr>
+
+    <p>select your language</p>
+    <input type="checkbox" name="language" id="english" type="english"/><label for="English">English</label>
+    <input type="checkbox" name="language" id="hindi" checked type="hindi" /><label for="hindi">hindi</label>
+    <input type="checkbox" name="language" id="marathi" type="marathi" /><label for="marathi">marathi</label>
+    <br><hr>
+    <label for="color">select any color</label>
+    <input type="color">
+    <br><hr>
+
+    <label for="paymentoption"> select the payment method</label>
+    <select type="payment" id="paymentoption">
+
+    
+    <option value="gpay">gpay</option>
+    <option value="phpnepay">phonepay</option>
+    <option value="UPI">UPI</option>
+    <option value="cod">COD</option>
+    </select>
+    <br><hr>
+    <label for="cmts">plz provide the valuable feebback</label>
+    <!-- <input type="text" id="cmts">-->
+    <textarea name="comment" id="cmts" rows="10" cols="195"
+     placeholder="plz Enter your thoughts"></textarea>
+    <br><hr>
+    <input type="reset">
+    <input type="submit">
+    
+
+ 
+
+</form>   
+</body>
+</html>

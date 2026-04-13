@@ -1,0 +1,15 @@
+body{
+    font-size: 20px;
+    font-family: cursive;
+    text-align: end;
+    color: #f5ffa8;
+    background: #880909;
+
+}
+article{
+    background: #df2141;
+    padding: 45px;
+    margin: 40px;
+    font-size: 16px;
+    border-radius: 8%;
+}

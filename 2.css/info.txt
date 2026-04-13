@@ -1,0 +1,7 @@
+##favicon : use to selct the favicon to be displayed the smaal icon 
+           > when we open the web tab.
+           > when can convert png into ico/favicon
+            >text-> ico/favicon
+            >emoji-> ico/favicon
+
+            >>its been downloaded into the zip file

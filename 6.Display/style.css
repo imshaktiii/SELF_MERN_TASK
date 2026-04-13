@@ -1,0 +1,54 @@
+*{
+    border:1px solid green;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p{
+    /* display: block; */
+    width: 60%;
+    display: inline;
+    /*! display: inline;
+    use to placed a new tag and use the new tag after the several tags been placed , it been adjusted by the screen resolution and size , it the main task of the inline  */
+  
+
+}
+a{
+    display: block; 
+     /*
+     ! display: block; 
+    so we use the block to make the content in only that specific part of sceen , if we assign the block no other tag come and been place after the specific tag we have used for block */
+
+}
+
+img{
+    width: 50%;
+    height: auto;
+    display: inline-block;
+}
+
+ul{
+    list-style: none;
+    text-align: right;
+    background-color: black;
+    padding: 30px;
+}
+ul > li > a {
+    text-decoration: none;
+}
+li{
+    
+    display: inline;
+    text-align: right;
+}
+a{
+    display: inline;
+    /* !display: inline;
+    used to make the navigation bar component in oneline acter one after one */
+}
+
+li>a:hover{
+    color:white;
+    /* this hover tag changes the color of the text when we keep the cusor on the txt  */
+}

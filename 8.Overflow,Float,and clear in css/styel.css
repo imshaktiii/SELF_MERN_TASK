@@ -1,0 +1,36 @@
+.container1{
+    /* width: 400px;
+    height: 400px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border: 1px solid violet;
+    /* overflow: visible; */
+    /* overflow: hidden; */
+    /* overflow: scroll; */
+    overflow: auto;
+    /* overflow: auto; used to inhirit the all the overflow tecniques , so thats the way we use auto as the dfault
+     */
+    text-align: justify; */
+}
+
+.container1{
+    /* height: 400vh; */
+    overflow: auto;
+
+
+    .img1{
+        float:right;
+    }
+
+
+    .img2{
+        float:left;
+    }
+
+    .p1{
+        clear: left;
+    }
+
+    p2{
+        clear: both;
+    }
+}

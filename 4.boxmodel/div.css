@@ -1,0 +1,15 @@
+body{
+    margin: 0px;
+}
+div{
+    border: 15px solid greenyellow;
+    padding: 35px 40px 34px 50px;
+    /* padding-left: 83px; */
+    margin: 25px 40px 50px 34px;
+    width: 250px;
+    height: 300px;
+}
+.box1{
+    padding: 50px;
+    border: 5px dashed #361ab3;
+}

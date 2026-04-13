@@ -1,0 +1,83 @@
+.container{
+    width:650px;
+    height: 600px;
+    background-color: aqua;
+
+}
+
+.box{
+    color: white;
+    width: 100px;
+    height: 100px;
+}
+
+.static{
+    position: static;
+    background-color: black;
+}
+    /* by default value of the position of the component is the static, so tension brum just chill  */
+
+.rel{
+     position: relative;
+     background-color: red;
+     /* top: 54px;
+     left: 120px; */
+     top: 0px;
+     left: 200px;
+     bottom: 5px;
+     right: 15px;
+     z-index: 5;
+    /* z-index: 5; >> so basically z index is used to keep the priority to the component when 2 component are at been same placed and overplaced on one on one , so it give more priority to the z-index based on the value */
+
+
+
+}
+
+    /* top: 54px;
+     left: 120px; used to control the component where to adjust in the window */
+      /*  bottom: 2px;
+    right: 30px; so we have used the left right bottom and top to adjust the component in the window  by using the relative type of the position adjuster  */
+
+.abs{
+    background-color: blueviolet;
+    position: absolute;
+    /* top: 0px;
+    left: 0px; */
+    top: 150px;
+    left: 200px;
+    
+}
+
+    /*   position: absolute;
+    top: 0px;
+    left: 0px;  >> so, basically we use absolute for keeping the commponent in the parent top thats the actuall work of the absoult and this abs use the component at the parent of it and work betwwen the root element , is we assign the parent so it will bw adjustable anywhere in top u need */
+
+
+.fix{
+    background-color: brown;
+    /* z-index: 5; */
+    position: fixed;
+    top: 10px;
+    left: 0;
+}
+
+    /*
+    !position: fixed;
+    so, basically fixed is used to fix the component in the window , when we are going to scroll the window we can see that component are been scrolled but when we scroll the use the fix the component does't mean to scroll it been stable, so basically this type of position technique use in the navigation bar , to fix the navigatoion bar at the top only,, thats the reason!! 
+     */
+
+.sti{
+    background-color: darkorange;
+    position: sticky;
+    top: 300px;
+    left: 200px;
+}
+
+    /*  !position: sticky;
+    top: 300px;
+    left: 200px;  >>> so basically sticky is same like the fixed but its only fixed untill the parent class , if the parent class end it will also scroll up , thats the reason we use sticky to be motionterated in the specific point ..... */
+
+.blk{
+    background-color: hotpink;
+    height: 400vh;
+}

@@ -1,0 +1,79 @@
+/* 
+* selector type syntax:
+{
+    propertykey:propertyvalue
+}
+*/
+/* 
+! 1.ELement selector
+
+p{
+    color:red;
+
+}
+h2{
+    color:brown;
+    background-color: bisque;
+}
+*/
+
+/*! 2.ID Selector 
+#p1{
+    color:yellow;
+    background: #000;
+}
+#p2{
+    font-family: cursive;
+}
+    
+*/
+
+/* ! Class Selector 
+.p1{
+    color: red;
+    background: blanchedalmond;  
+}
+
+.headingstyles{
+    font: bold;
+    font-size: large;
+    color: blue;
+}*/
+
+/* *specificity Order  >>ID >> class >>ELement
+#p3{
+    color: blueviolet;  ------------> so the 1st priority is given to the id selector
+}
+.p3{
+    color: antiquewhite;
+
+}
+p3{
+    color: sandybrown;
+}*/
+
+ /* ! UNIViERSAL  Selector
+ 
+ *{
+    font-family: 'Courier New', Courier, monospace;
+    color: green;
+ }
+ */
+
+ /* ! Decendent selector 
+ 
+ ✔ Option 1: Use ID selector (BEST for your case)
+#dirsel > #p4{
+    color: hotpink;
+}
+✔ Option 2: Use element selector
+#dirsel > p{
+    color: hotpink;
+}
+✔ Option 3: Descendant selector (not only direct child)
+#dirsel p{
+    color: hotpink;
+}*/
+#dirsel > p{
+    color: hotpink;
+} 

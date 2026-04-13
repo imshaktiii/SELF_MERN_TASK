@@ -1,0 +1,49 @@
+h1{
+    text-align: justify end;
+    /* text-align: justify; to set the txt in the window at the fit moment  */
+    background: lightblue;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration: line-through;
+    text-indent: 40px;
+
+}
+button{
+    text-decoration: underline;
+    text-indent: 50px;
+    /* text-indent: 50px; used for indent or the space before the paragrap */
+
+    letter-spacing: 0.20rem;
+
+
+
+}
+.p2{
+    text-decoration-color: rgb(66, 27, 27);
+     text-decoration: dotted;
+    text-indent: 50px;
+    /* text-indent: 50px; used for indent or the space before the paragrap */
+
+    letter-spacing: 0.20rem;
+    /* 
+    !letter-spacing: 0.20rem; 
+    use to make the [spacing between the letter in betwwenn the letter or the word of the paragraph fucking bitch]*/
+
+    line-height: 1.2rem;
+    /* 
+    !line-height: 1.2rem; 
+    use to make efficent to be readed */
+
+    word-spacing: 0.23rem;
+    /*! word-spacing: 0.23rem; 
+    used to make the space between the words */
+
+
+
+} 
+#p1{
+    text-shadow: 1px 1px #ce17a0;
+    /* !text-shadow: 1px 1px #ce17a0;
+     use to make the line or paragraph bold and make the shadow to the txt and adjusting the txt color with it and its also use make the control on the bluribility */
+    font-family: "Playwrite IE", cursive;;
+}
